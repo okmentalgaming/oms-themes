@@ -14,9 +14,9 @@
     "type": "pack"
   },
   "app": {
-    "version": "1.0.24",
-    "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/app-1.0.24.pack",
-    "sha256": "ed728585eac31b100ff5096bcbf95893582cec3458d7ea3da3f3d89a3c737b1d",
+    "version": "1.0.25",
+    "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/app-1.0.25.pack",
+    "sha256": "60f3b17b4cfab541905255661a051ac61679f59299762f66cc13adc18a607579",
     "type": "pack"
   },
   "themePacks": [
