@@ -3,14 +3,14 @@
     {
       "id": "ewc",
       "name": "EWC",
-      "version": "1.0.21",
-      "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/ewc-1.0.21.zip"
+      "version": "1.0.22",
+      "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/ewc-1.0.22.zip"
     }
   ],
   "engine": {
-    "version": "1.0.13",
-    "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/engine-1.0.13.pack",
-    "sha256": "cb2f2227f286c905a78ddff7cfd8eec13e982e4db08eb3251cbca0e2eed9b06e",
+    "version": "1.0.14",
+    "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/engine-1.0.14.pack",
+    "sha256": "8ab4a97b4558d3b09d1bf48f5d0c34587f793e8b163d67a9cc5114b73ca7ce0c",
     "type": "pack"
   },
   "app": {
