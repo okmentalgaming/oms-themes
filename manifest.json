@@ -14,9 +14,9 @@
     "type": "pack"
   },
   "app": {
-    "version": "1.0.25",
-    "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/app-1.0.25.pack",
-    "sha256": "60f3b17b4cfab541905255661a051ac61679f59299762f66cc13adc18a607579",
+    "version": "1.0.27",
+    "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/app-1.0.27.pack",
+    "sha256": "66b1f6827370fff9cb6fabf55700b0d413e22320177643a601cd81065b3a9590",
     "type": "pack"
   },
   "themePacks": [
@@ -34,5 +34,88 @@
       ],
       "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/pmgo-1.0.5-1.pack"
     }
-  ]
+  ],
+  "tools": {
+    "bg": {
+      "version": "1",
+      "files": [
+        {
+          "name": "ort-wasm-simd-threaded.wasm",
+          "size": 11246032,
+          "sha256": "207d02be4591c156b0a98f024f3d58005b5b04c92274d759fb390338c63559ea",
+          "parts": [
+            {
+              "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/bg-1-ort-wasm-simd-threaded-01.pack",
+              "sha256": "51889cbf73d27e7140af2c1ca8981ce9c4b966443eb1127374ce28f559aeb2e3",
+              "size": 11246060
+            }
+          ]
+        },
+        {
+          "name": "isnet.onnx",
+          "size": 178648008,
+          "sha256": "60920e99c45464f2ba57bee2ad08c919a52bbf852739e96947fbb4358c0d964a",
+          "parts": [
+            {
+              "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/bg-1-isnet-01.pack",
+              "sha256": "36d52e52fd8b5709c321359fad0d06cb8cc2f6a148577740edd02a5bdfd4af0d",
+              "size": 20971548
+            },
+            {
+              "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/bg-1-isnet-02.pack",
+              "sha256": "7887d6fc8dfa147e2a50e894913c8abed62d6e73661e0904926e94a93863d604",
+              "size": 20971548
+            },
+            {
+              "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/bg-1-isnet-03.pack",
+              "sha256": "30c46f93e550ec7a834eb3b7ee353fc1c6a7598d9113cdcd250b6b5272b066bf",
+              "size": 20971548
+            },
+            {
+              "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/bg-1-isnet-04.pack",
+              "sha256": "cc9aba728f58f34546884e79b582c66546c0c39181103f923ba4b15030e9ac68",
+              "size": 20971548
+            },
+            {
+              "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/bg-1-isnet-05.pack",
+              "sha256": "97ff8eb23facca3ce9587e2d5000c95399bf9577f555f36db1c6ace7e4a5bd95",
+              "size": 20971548
+            },
+            {
+              "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/bg-1-isnet-06.pack",
+              "sha256": "8607da02ab53069f07625b4a6e30550526a5b32be4c150fc165adcaf6425e6ff",
+              "size": 20971548
+            },
+            {
+              "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/bg-1-isnet-07.pack",
+              "sha256": "9c2f9e65cd95fa9c0721cf0a30108f0e3401b66f6dad6eb6dedfb1284b43e1ab",
+              "size": 20971548
+            },
+            {
+              "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/bg-1-isnet-08.pack",
+              "sha256": "8bd4991809b74b0dd73e4e58c16dc5d1c9badfa02679d976c70522233895243d",
+              "size": 20971548
+            },
+            {
+              "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/bg-1-isnet-09.pack",
+              "sha256": "1e0b0758ddfd160dc9d3d500b3344fd42231a0edefa619e5162dd8d033f9abc9",
+              "size": 10875876
+            }
+          ]
+        },
+        {
+          "name": "yunet.onnx",
+          "size": 232589,
+          "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+          "parts": [
+            {
+              "url": "https://raw.githubusercontent.com/okmentalgaming/oms-themes/main/bg-1-yunet-01.pack",
+              "sha256": "193b89a15aa92459934666b7309f2ddb350c206512e00fc35efea6893c7ace88",
+              "size": 232617
+            }
+          ]
+        }
+      ]
+    }
+  }
 }
